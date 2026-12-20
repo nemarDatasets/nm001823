@@ -24,3 +24,7 @@ At the dataset root:
 ## How to acknowledge
 
 Bremnes, H. S., Szymanik, J., & Baggio, G. (2024). *The interplay of computational complexity and memory load during quantifier verification*. Language, Cognition and Neuroscience. DataverseNO. https://doi.org/10.18710/LODKEF
+
+## De-identification
+
+- Acquisition timestamps (`acq_time`) in `*_scans.tsv` are set to `n/a`, and BrainVision `New Segment` recording timestamps in `*.vmrk` were stripped.

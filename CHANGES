@@ -1,3 +1,7 @@
+1.0.2	2026-12-20
+  - Removed day-level acq_time dates across 48 *_scans.tsv files (set to n/a) and stripped BrainVision New Segment recording timestamps across 48 *.vmrk files.
+  - Removed upstream DatasetDOI from dataset_description.json (retained in SourceDatasets) and pinned SourceDatasets[0].Version to 1.
+
 1.0.1	2026-12-20
   - Added ethics, source dataset, citation, and repository documentation metadata.
 

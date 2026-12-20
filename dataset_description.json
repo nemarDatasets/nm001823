@@ -3,8 +3,8 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
-    "Heming Str\u00f8mholt Bremnes",
-    "Giosu\u00e8 Baggio"
+    "Heming Strømholt Bremnes",
+    "Giosuè Baggio"
   ],
   "GeneratedBy": [
     {
@@ -14,15 +14,15 @@
     }
   ],
   "License": "CC0-1.0",
-  "DatasetDOI": "doi:10.18710/LODKEF",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "Approved by the Norwegian Centre for Research Data (NSD), project number 455334; all participants provided written informed consent (Bremnes, Szymanik, & Baggio, 2024, Language, Cognition and Neuroscience)."
   ],
   "SourceDatasets": [
     {
       "DOI": "10.18710/LODKEF",
-      "URL": "https://doi.org/10.18710/LODKEF"
+      "URL": "https://doi.org/10.18710/LODKEF",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [

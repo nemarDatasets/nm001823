@@ -9,7 +9,7 @@ DataFile=sub-SM26_task-quantifier_eeg.eeg
 ; <Size in data points>, <Channel number (0 = marker is related to all channels)>
 ; Fields are delimited by commas, some fields might be omitted (empty).
 ; Commas in type or description text are coded as "\1".
-Mk1=New Segment,,1,1,0,20210429102858504656
+Mk1=New Segment,,1,1,0
 Mk2=Stimulus,S 35,52217,1,0
 Mk3=Stimulus,S 36,53051,1,0
 Mk4=Stimulus,S 37,54719,1,0
