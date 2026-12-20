@@ -1,2 +1,5 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - Added ethics, source dataset, citation, and repository documentation metadata.
+
+1.0.0	2026-12-17
   - Initial BIDS conversion and validation.

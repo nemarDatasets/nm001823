@@ -1,6 +1,26 @@
-References
-----------
-Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
+# Data for The interplay of computational complexity and memory load during quantifier verification
 
-Pernet, C. R., Appelhoff, S., Gorgolewski, K. J., Flandin, G., Phillips, C., Delorme, A., Oostenveld, R. (2019). EEG-BIDS, an extension to the brain imaging data structure for electroencephalography. Scientific Data, 6, 103.https://doi.org/10.1038/s41597-019-0104-8
+## Dataset overview
 
+This dataset contains EEG recordings from Bremnes, Szymanik, & Baggio (2024), *Language, Cognition and Neuroscience*. The source dataset is hosted by DataverseNO (doi:10.18710/LODKEF). The data are released under the CC0-1.0 license.
+
+There are 48 participants: `sub-SM01`–`sub-SM50`, with the non-present IDs omitted in `participants.tsv` (`sub-SM10` and `sub-SM20`). There are 0 sessions and 48 continuous EEG recordings. The neuralreport summary gives a total recording duration of 63.588744 hours. Each recording has 32 channels sampled at 1000 Hz. The task present on disk is `quantifier`.
+
+## Ethics & Informed Consent
+
+The study was approved by the Norwegian Centre for Research Data (NSD), project number 455334. All participants provided written informed consent.
+
+## Directory layout
+
+At the dataset root:
+
+- `LICENSE` — official CC0-1.0 license
+- `dataset_description.json` — BIDS dataset metadata
+- `participants.tsv` and `participants.json` — participant data and column definitions
+- `CHANGES` — dataset version history
+- `derivatives/neuralreport/` — neuralreport quality-control derivative
+- `sub-SM01/`, `sub-SM02/`, `sub-SM03/`, `sub-SM04/`, `sub-SM05/`, `sub-SM06/`, `sub-SM07/`, `sub-SM08/`, `sub-SM09/`, `sub-SM11/`, `sub-SM12/`, `sub-SM13/`, `sub-SM14/`, `sub-SM15/`, `sub-SM16/`, `sub-SM17/`, `sub-SM18/`, `sub-SM19/`, `sub-SM21/`, `sub-SM22/`, `sub-SM23/`, `sub-SM24/`, `sub-SM25/`, `sub-SM26/`, `sub-SM27/`, `sub-SM28/`, `sub-SM29/`, `sub-SM30/`, `sub-SM31/`, `sub-SM32/`, `sub-SM33/`, `sub-SM34/`, `sub-SM35/`, `sub-SM36/`, `sub-SM37/`, `sub-SM38/`, `sub-SM39/`, `sub-SM40/`, `sub-SM41/`, `sub-SM42/`, `sub-SM43/`, `sub-SM44/`, `sub-SM45/`, `sub-SM46/`, `sub-SM47/`, `sub-SM48/`, `sub-SM49/`, and `sub-SM50/` — participant EEG data, channels, events, and scans
+
+## How to acknowledge
+
+Bremnes, H. S., Szymanik, J., & Baggio, G. (2024). *The interplay of computational complexity and memory load during quantifier verification*. Language, Cognition and Neuroscience. DataverseNO. https://doi.org/10.18710/LODKEF
