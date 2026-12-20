@@ -1,18 +1,43 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "authors": {
-    "Heming Strømholt Bremnes": {},
-    "Giosuè Baggio": {}
-  },
   "title": "Data for The interplay of computational complexity and memory load during quantifier verification",
+  "description": "This dataset contains continuous EEG recordings from 48 participants performing a quantifier verification task. It accompanies a study of how computational complexity and memory load interact during the verification of quantified sentences. Recordings used 32 channels sampled at 1000 Hz and are organized in BIDS format.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
+  "authors": {
+    "Heming Strømholt Bremnes": {
+      "orcid": "0000-0002-6390-5611",
+      "affiliations": [
+        {
+          "name": "NTNU – Norwegian University of Science and Technology"
+        }
+      ]
+    },
+    "Giosuè Baggio": {}
+  },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "quantifier verification"
+    },
+    {
+      "term": "computational complexity"
+    },
+    {
+      "term": "memory load"
+    },
+    {
+      "term": "language processing"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
   ],
-  "resource_type_specific": "EEG Dataset",
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/nm001823",
@@ -25,15 +50,15 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.21105/joss.01896",
+      "identifier": "10.18710/LODKEF",
       "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0104-8",
-      "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
     }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
   ],
   "sizes": [
     "13.65 GB (98 files)"
@@ -47,26 +72,6 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "EEG dataset accompanying a study of quantifier verification, examining how computational complexity and memory load interact during sentence-picture verification. The data are organized in BIDS format using MNE-BIDS.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "quantifiers"
-    },
-    {
-      "term": "sentence verification"
-    },
-    {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
-    },
-    {
-      "term": "computational complexity"
-    }
-  ],
-  "source_hash": "9ec58a83c7225f1d321619d6a5524506d3df238fd35a445a21e3e49b4c3e883b"
+  "methods_description": "Continuous EEG was recorded from 48 participants with 32 channels at a 1000 Hz sampling rate during a quantifier verification task. The study was approved by the Norwegian Centre for Research Data (NSD), and all participants gave written informed consent.",
+  "source_hash": "99da2a80478854f6861883b7c091f0ef71f1c504d3b84952a9e7a48ef828c335"
 }
