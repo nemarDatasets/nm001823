@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for The interplay of computational complexity and memory load during quantifier verification",
-  "description": "This dataset contains continuous EEG recordings from 48 participants performing a quantifier verification task. It accompanies a study of how computational complexity and memory load interact during the verification of quantified sentences. Recordings used 32 channels sampled at 1000 Hz and are organized in BIDS format.",
+  "description": "This dataset contains continuous EEG recordings from 48 participants performing a quantifier verification task. It was collected to study how computational complexity and working memory load interact during the verification of quantified sentences. Data were recorded from 32 channels at 1000 Hz and are organized in BIDS format.",
+  "methods_description": "Continuous EEG was recorded from 32 channels at a 1000 Hz sampling rate while participants performed a quantifier verification task. All participants gave written informed consent, and the study was approved by the Norwegian Centre for Research Data (NSD).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -72,6 +73,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "methods_description": "Continuous EEG was recorded from 48 participants with 32 channels at a 1000 Hz sampling rate during a quantifier verification task. The study was approved by the Norwegian Centre for Research Data (NSD), and all participants gave written informed consent.",
-  "source_hash": "99da2a80478854f6861883b7c091f0ef71f1c504d3b84952a9e7a48ef828c335"
+  "source_hash": "22352f44aec6c7270e285fbad2ece2d74bb4ec44b8ce35e452df944495ec2e86"
 }
