@@ -4,11 +4,11 @@
 
 This dataset contains EEG recordings from Bremnes, Szymanik, & Baggio (2024), *Language, Cognition and Neuroscience*. The source dataset is hosted by DataverseNO (doi:10.18710/LODKEF). The data are released under the CC0-1.0 license.
 
-There are 48 participants: `sub-SM01`–`sub-SM50`, with the non-present IDs omitted in `participants.tsv` (`sub-SM10` and `sub-SM20`). There are 0 sessions and 48 continuous EEG recordings. The neuralreport summary gives a total recording duration of 63.588744 hours. Each recording has 32 channels sampled at 1000 Hz. The task present on disk is `quantifier`.
+There are 48 participants: `sub-SM01`–`sub-SM50`, with the non-present IDs omitted in `participants.tsv` (`sub-SM10` and `sub-SM20`). There are 0 sessions and 48 continuous EEG recordings. The neuralreport summary gives a total recording duration of 63.588744 hours. Each recording has 32 channels sampled at 1000 Hz, acquired with the reference on the left mastoid. The task present on disk is `quantifier`.
 
 ## Ethics & Informed Consent
 
-The study was approved by the Norwegian Centre for Research Data (NSD), project number 455334. All participants provided written informed consent.
+The paper (https://doi.org/10.1080/23273798.2023.2236253) states: "All participants gave their written informed consent and were compensated with a voucher. The study had been approved prior to commencement by the Norwegian Centre for Research Data (NSD; project nr. 455 334)."
 
 ## Directory layout
 
@@ -23,7 +23,14 @@ At the dataset root:
 
 ## How to acknowledge
 
-Bremnes, H. S., Szymanik, J., & Baggio, G. (2024). *The interplay of computational complexity and memory load during quantifier verification*. Language, Cognition and Neuroscience. DataverseNO. https://doi.org/10.18710/LODKEF
+Bremnes, H. S., Szymanik, J., & Baggio, G. (2024). *The interplay of computational complexity and memory load during quantifier verification*. Language, Cognition and Neuroscience. https://doi.org/10.1080/23273798.2023.2236253
+
+Source data: DataverseNO, https://doi.org/10.18710/LODKEF
+
+## Source
+
+- DOI: 10.18710/LODKEF (DataverseNO, version 1)
+- URL: https://doi.org/10.18710/LODKEF
 
 ## De-identification
 

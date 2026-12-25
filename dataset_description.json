@@ -4,6 +4,7 @@
   "DatasetType": "raw",
   "Authors": [
     "Heming Strømholt Bremnes",
+    "Jakub Szymanik",
     "Giosuè Baggio"
   ],
   "GeneratedBy": [
@@ -14,9 +15,9 @@
     }
   ],
   "License": "CC0-1.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
-    "Approved by the Norwegian Centre for Research Data (NSD), project number 455334; all participants provided written informed consent (Bremnes, Szymanik, & Baggio, 2024, Language, Cognition and Neuroscience)."
+    "All participants gave their written informed consent and were compensated with a voucher. The study had been approved prior to commencement by the Norwegian Centre for Research Data (NSD; project nr. 455 334)."
   ],
   "SourceDatasets": [
     {
@@ -26,7 +27,8 @@
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.1080/23273798.2023.2236253",
     "https://doi.org/10.18710/LODKEF"
   ],
-  "HowToAcknowledge": "Bremnes, H. S., Szymanik, J., & Baggio, G. (2024). The interplay of computational complexity and memory load during quantifier verification. Language, Cognition and Neuroscience. DataverseNO. https://doi.org/10.18710/LODKEF"
+  "HowToAcknowledge": "Cite the paper: Bremnes, H. S., Szymanik, J., & Baggio, G. The interplay of computational complexity and memory load during quantifier verification. Language, Cognition and Neuroscience. https://doi.org/10.1080/23273798.2023.2236253. Cite the source data: https://doi.org/10.18710/LODKEF"
 }
