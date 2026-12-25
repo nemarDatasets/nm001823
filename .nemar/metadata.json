@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for The interplay of computational complexity and memory load during quantifier verification",
-  "description": "This dataset contains continuous EEG recordings from 48 participants performing a quantifier verification task. It was collected to study how computational complexity and working memory load interact during the verification of quantified sentences. Data were recorded from 32 channels at 1000 Hz and are organized in BIDS format.",
-  "methods_description": "Continuous EEG was recorded from 32 channels at a 1000 Hz sampling rate while participants performed a quantifier verification task. All participants gave written informed consent, and the study was approved by the Norwegian Centre for Research Data (NSD).",
+  "description": "This dataset contains continuous EEG recordings from 48 participants performing a quantifier verification task. It was collected to examine how the computational complexity of quantifiers interacts with working memory load during sentence-picture verification. Data are organized in BIDS format and were converted from the original DataverseNO deposit.",
+  "methods_description": "EEG was recorded continuously from 32 channels at 1000 Hz with the reference on the left mastoid while participants performed a quantifier verification task. All participants gave written informed consent.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,11 +15,29 @@
         }
       ]
     },
-    "Giosuè Baggio": {}
+    "Giosuè Baggio": {
+      "orcid": "0000-0001-5086-0365",
+      "affiliations": [
+        {
+          "name": "Language Aquisition and Language Processing Lab, Department of Language and Literature, Norwegian University of Science and Technology, Trondheim, Norway"
+        }
+      ]
+    },
+    "Jakub Szymanik": {
+      "orcid": "0000-0002-6145-6322",
+      "affiliations": [
+        {
+          "name": "Center for Mind/Brain Sciences, Department of Information Engineering and Computer Science, University of Trento, Trento, Italy"
+        }
+      ]
+    }
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "quantifier verification"
@@ -28,15 +46,16 @@
       "term": "computational complexity"
     },
     {
-      "term": "memory load"
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+    },
+    {
+      "term": "semantics"
     },
     {
       "term": "language processing"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -54,6 +73,11 @@
       "identifier": "10.18710/LODKEF",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1080/23273798.2023.2236253",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -73,5 +97,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "22352f44aec6c7270e285fbad2ece2d74bb4ec44b8ce35e452df944495ec2e86"
+  "source_hash": "f1dddc2508bac54e4f686c435d0038dfa22d941d2fddca0831a40720db0a8e8f"
 }
