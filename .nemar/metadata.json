@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for ‘The interplay of computational complexity and memory load during quantifier verification’",
-  "description": "Raw, continuous BrainVision EEG recordings from 48 participants performing a picture-sentence verification task. Participants held two or four digits in memory while judging whether a sentence described a picture, allowing the study of how computational complexity of quantifiers interacts with memory load. Stimulus markers encode word, quantifier class (Aristotelian, numerical, proportional positive, proportional negative) and digit load.",
-  "methods_description": "EEG was recorded with a Brain Products actiCAP system with 32 electrodes and a left mastoid reference, at a 1000 Hz sampling rate. Amplifier settings were a 10 s time constant and a 150 Hz software high cutoff, with notch filtering off. Participants verified sentences against pictures while remembering two or four digits.",
+  "description": "Raw, continuous BrainVision EEG recordings from 48 participants performing a picture-sentence verification task. Participants held two or four digits in memory while judging whether a sentence described a picture. The sentences contained Aristotelian, numerical, or proportional (positive and negative) quantifiers. The dataset supports investigation of how computational complexity and memory load interact during quantifier verification.",
+  "methods_description": "EEG was recorded with a Brain Products actiCAP system with 32 electrodes and a left mastoid reference, at a sampling rate of 1000 Hz. Stimulus markers encode the word, quantifier class and digit memory load (2 or 4 digits). The BrainVision Recorder headers specify a 10 s amplifier time constant and a 150 Hz software high cutoff, with notch filtering off.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -94,5 +94,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "5fcde051922f724dff76969e4aadb652b109bc0b3b4bc6963a0855f7092465f4"
+  "source_hash": "32d259d5136fb2e5911220687c4c111646111cfac2653019c1fa3f7f9d5bca85"
 }
