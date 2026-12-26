@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+  - Regenerated NeuralReport for all 48 recordings using the updated BrainVision headers.
+
 1.0.6	2026-12-26
   - Removed impedance measurement times from all 48 BrainVision headers while retaining the impedance values and signal files.
   - Documented the task, acquisition and analysis references, stimulus count, source scope and historical timestamps in README.md.
