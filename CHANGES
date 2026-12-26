@@ -1,3 +1,9 @@
+1.0.5	2026-12-26
+  - Stated in the README that earlier commits hold recording dates in the 48 *_scans.tsv files as well as in the 48 *.vmrk files.
+  - Added the condition key for the 32 stimulus codes, from the source script individual_compmemory.m, to the README and the 48 *_events.json files.
+  - Set low_cutoff in the 48 *_channels.tsv files to 0.0159 Hz, from the recorder's 10 s time constant (was 0.0).
+  - Removed a local environment name from the quality-control summary.
+
 1.0.4	2026-12-26
   - Set the dataset title to the exact title of the source record.
   - Recorded the recorder's amplifier and software filter settings, read from the .vhdr files, in the 48 *_eeg.json sidecars.

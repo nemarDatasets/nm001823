@@ -4,9 +4,28 @@
 
 This dataset contains EEG recordings from Bremnes, Szymanik, & Baggio (2024), *Language, Cognition and Neuroscience*. The source dataset is hosted by DataverseNO (doi:10.18710/LODKEF). The data are released under the CC0-1.0 license.
 
-There are 48 participants: `sub-SM01`–`sub-SM50`, with the non-present IDs omitted in `participants.tsv` (`sub-SM10` and `sub-SM20`). There are 0 sessions and 48 continuous EEG recordings. The neuralreport summary gives a total recording duration of 63.588744 hours. Each recording has 32 channels sampled at 1000 Hz, acquired with the reference on the left mastoid. The task present on disk is `quantifier`. The recorder settings stored in every `.vhdr` file are a 10 s time constant and 1000 Hz high cutoff on the amplifier, and a 150 Hz high cutoff in the recording software, with no notch filter.
+There are 48 participants: `sub-SM01`–`sub-SM50`, with the non-present IDs omitted in `participants.tsv` (`sub-SM10` and `sub-SM20`). The labels are the source file names; the source readme explains the prefix SM as "subject + memory". There are 0 sessions and 48 continuous EEG recordings. The neuralreport summary gives a total recording duration of 63.588744 hours. Each recording has 32 channels sampled at 1000 Hz, acquired with the reference on the left mastoid. The task present on disk is `quantifier`. The recorder settings stored in every `.vhdr` file are a 10 s time constant and 1000 Hz high cutoff on the amplifier, and a 150 Hz high cutoff in the recording software, with no notch filter.
 
 This dataset covers the EEG recordings that the source deposit distributes as `EEG.zip`. The behavioural files, derived ERP and interaction tables, and R and MATLAB analysis scripts in the same deposit are not included. The source readme states that participants excluded from the analysis are not in the deposit.
+
+## Event codes
+
+The `trial_type` column of each `*_events.tsv` file holds the recorder marker, for example `Stimulus/S 11`. The key below comes from the comments in the source script `individual_compmemory.m`, and every `*_events.json` file repeats it for each code.
+
+| Quantifier class | Digit load | Quantifier | Noun | Adjective, true | Adjective, false |
+|---|---|---|---|---|---|
+| Aristotelian | 2 | S 11 | S 12 | S 13 | S 14 |
+| Aristotelian | 4 | S 15 | S 16 | S 17 | S 18 |
+| Numerical | 2 | S 21 | S 22 | S 23 | S 24 |
+| Numerical | 4 | S 25 | S 26 | S 27 | S 28 |
+| Proportional positive | 2 | S 31 | S 32 | S 33 | S 34 |
+| Proportional positive | 4 | S 35 | S 36 | S 37 | S 38 |
+| Proportional negative | 2 | S 41 | S 42 | S 43 | S 44 |
+| Proportional negative | 4 | S 45 | S 46 | S 47 | S 48 |
+
+The `value` column is an integer from 1 to 32 assigned to these markers during conversion.
+
+In `*_channels.tsv`, `low_cutoff` is 0.0159 Hz, which is the amplifier's 10 s time constant converted with 1/(2πτ), and `high_cutoff` is the 150 Hz recording software cutoff.
 
 ## Ethics & Informed Consent
 
@@ -37,4 +56,4 @@ Source data: DataverseNO, https://doi.org/10.18710/LODKEF
 ## De-identification
 
 - Acquisition timestamps (`acq_time`) in `*_scans.tsv` are set to `n/a`, and BrainVision `New Segment` recording timestamps in `*.vmrk` were stripped.
-- Earlier commits in this repository's git history still contain the 48 `*.vmrk` files with their original recording date and time. The 48 current `*.vmrk` files do not.
+- Earlier commits in this repository's git history still contain the original recording date and time in two places: the 48 `*.vmrk` files and the `acq_time` column of the 48 `*_scans.tsv` files. The 48 current `*.vmrk` files and the 48 current `*_scans.tsv` files do not.

@@ -11,9 +11,43 @@
         "Description": "The event onset time in number of sampling points.First sample is 0."
     },
     "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
+        "Description": "Integer assigned to each marker name during BIDS conversion (1 to 32, in order of marker name). The original recorder code is the number in trial_type."
     },
     "trial_type": {
-        "Description": "The type, category, or name of the event."
+        "Description": "Marker name from the BrainVision marker file. The levels give the condition of each code as commented in the source deposit's script individual_compmemory.m: quantifier class, digit load, sentence truth value (adjective only) and the word being presented.",
+        "Levels": {
+            "Stimulus/S 11": "Aristotelian, 2 digits, quantifier onset",
+            "Stimulus/S 12": "Aristotelian, 2 digits, noun onset",
+            "Stimulus/S 13": "Aristotelian, 2 digits, true, adjective onset",
+            "Stimulus/S 14": "Aristotelian, 2 digits, false, adjective onset",
+            "Stimulus/S 15": "Aristotelian, 4 digits, quantifier onset",
+            "Stimulus/S 16": "Aristotelian, 4 digits, noun onset",
+            "Stimulus/S 17": "Aristotelian, 4 digits, true, adjective onset",
+            "Stimulus/S 18": "Aristotelian, 4 digits, false, adjective onset",
+            "Stimulus/S 21": "Numerical, 2 digits, quantifier onset",
+            "Stimulus/S 22": "Numerical, 2 digits, noun onset",
+            "Stimulus/S 23": "Numerical, 2 digits, true, adjective onset",
+            "Stimulus/S 24": "Numerical, 2 digits, false, adjective onset",
+            "Stimulus/S 25": "Numerical, 4 digits, quantifier onset",
+            "Stimulus/S 26": "Numerical, 4 digits, noun onset",
+            "Stimulus/S 27": "Numerical, 4 digits, true, adjective onset",
+            "Stimulus/S 28": "Numerical, 4 digits, false, adjective onset",
+            "Stimulus/S 31": "Proportional positive, 2 digits, quantifier onset",
+            "Stimulus/S 32": "Proportional positive, 2 digits, noun onset",
+            "Stimulus/S 33": "Proportional positive, 2 digits, true, adjective onset",
+            "Stimulus/S 34": "Proportional positive, 2 digits, false, adjective onset",
+            "Stimulus/S 35": "Proportional positive, 4 digits, quantifier onset",
+            "Stimulus/S 36": "Proportional positive, 4 digits, noun onset",
+            "Stimulus/S 37": "Proportional positive, 4 digits, true, adjective onset",
+            "Stimulus/S 38": "Proportional positive, 4 digits, false, adjective onset",
+            "Stimulus/S 41": "Proportional negative, 2 digits, quantifier onset",
+            "Stimulus/S 42": "Proportional negative, 2 digits, noun onset",
+            "Stimulus/S 43": "Proportional negative, 2 digits, true, adjective onset",
+            "Stimulus/S 44": "Proportional negative, 2 digits, false, adjective onset",
+            "Stimulus/S 45": "Proportional negative, 4 digits, quantifier onset",
+            "Stimulus/S 46": "Proportional negative, 4 digits, noun onset",
+            "Stimulus/S 47": "Proportional negative, 4 digits, true, adjective onset",
+            "Stimulus/S 48": "Proportional negative, 4 digits, false, adjective onset"
+        }
     }
 }
