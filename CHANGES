@@ -1,3 +1,9 @@
+1.0.4	2026-12-26
+  - Set the dataset title to the exact title of the source record.
+  - Recorded the recorder's amplifier and software filter settings, read from the .vhdr files, in the 48 *_eeg.json sidecars.
+  - Stated in the README which files of the source deposit are and are not included, and that earlier commits hold dated marker files.
+  - Stored the quality-control report as a regular Git file and corrected its dataset identifier.
+
 1.0.3	2026-12-25
   - Added the omitted author Jakub Szymanik, as listed in the source record, and the paper DOI.
   - Replaced the ethics paraphrase with the exact wording of the paper.

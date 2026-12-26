@@ -1,10 +1,12 @@
-# Data for The interplay of computational complexity and memory load during quantifier verification
+# Data for ‘The interplay of computational complexity and memory load during quantifier verification’
 
 ## Dataset overview
 
 This dataset contains EEG recordings from Bremnes, Szymanik, & Baggio (2024), *Language, Cognition and Neuroscience*. The source dataset is hosted by DataverseNO (doi:10.18710/LODKEF). The data are released under the CC0-1.0 license.
 
-There are 48 participants: `sub-SM01`–`sub-SM50`, with the non-present IDs omitted in `participants.tsv` (`sub-SM10` and `sub-SM20`). There are 0 sessions and 48 continuous EEG recordings. The neuralreport summary gives a total recording duration of 63.588744 hours. Each recording has 32 channels sampled at 1000 Hz, acquired with the reference on the left mastoid. The task present on disk is `quantifier`.
+There are 48 participants: `sub-SM01`–`sub-SM50`, with the non-present IDs omitted in `participants.tsv` (`sub-SM10` and `sub-SM20`). There are 0 sessions and 48 continuous EEG recordings. The neuralreport summary gives a total recording duration of 63.588744 hours. Each recording has 32 channels sampled at 1000 Hz, acquired with the reference on the left mastoid. The task present on disk is `quantifier`. The recorder settings stored in every `.vhdr` file are a 10 s time constant and 1000 Hz high cutoff on the amplifier, and a 150 Hz high cutoff in the recording software, with no notch filter.
+
+This dataset covers the EEG recordings that the source deposit distributes as `EEG.zip`. The behavioural files, derived ERP and interaction tables, and R and MATLAB analysis scripts in the same deposit are not included. The source readme states that participants excluded from the analysis are not in the deposit.
 
 ## Ethics & Informed Consent
 
@@ -35,3 +37,4 @@ Source data: DataverseNO, https://doi.org/10.18710/LODKEF
 ## De-identification
 
 - Acquisition timestamps (`acq_time`) in `*_scans.tsv` are set to `n/a`, and BrainVision `New Segment` recording timestamps in `*.vmrk` were stripped.
+- Earlier commits in this repository's git history still contain the 48 `*.vmrk` files with their original recording date and time. The 48 current `*.vmrk` files do not.

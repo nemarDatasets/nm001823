@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Data for The interplay of computational complexity and memory load during quantifier verification`.
+Automated signal quality and feasibility summary for `Data for ‘The interplay of computational complexity and memory load during quantifier verification’`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

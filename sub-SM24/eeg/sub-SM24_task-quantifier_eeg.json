@@ -3,7 +3,13 @@
     "Manufacturer": "Brain Products",
     "PowerLineFrequency": 50.0,
     "SamplingFrequency": 1000.0,
-    "SoftwareFilters": "n/a",
+    "SoftwareFilters": {
+        "Recorder software filter": {
+            "High cutoff (Hz)": 150,
+            "Low cutoff": "Off",
+            "Notch": "Off"
+        }
+    },
     "RecordingDuration": 4524.799,
     "RecordingType": "continuous",
     "EEGReference": "left mastoid",
@@ -14,5 +20,12 @@
     "ECGChannelCount": 0,
     "EMGChannelCount": 0,
     "MiscChannelCount": 0,
-    "TriggerChannelCount": 0
+    "TriggerChannelCount": 0,
+    "HardwareFilters": {
+        "Amplifier filter": {
+            "Low cutoff (time constant, s)": 10,
+            "High cutoff (Hz)": 1000,
+            "Notch": "Off"
+        }
+    }
 }

@@ -1,8 +1,8 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-17T04:44:03+00:00",
-  "dataset_id": "bids_lodkef",
-  "dataset_title": "Data for The interplay of computational complexity and memory load during quantifier verification",
+  "dataset_id": "nm001823",
+  "dataset_title": "Data for ‘The interplay of computational complexity and memory load during quantifier verification’",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
