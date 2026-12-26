@@ -1,3 +1,8 @@
+1.0.6	2026-12-26
+  - Removed impedance measurement times from all 48 BrainVision headers while retaining the impedance values and signal files.
+  - Documented the task, acquisition and analysis references, stimulus count, source scope and historical timestamps in README.md.
+  - Specified DataverseNO release 1.0 and the recording software version.
+
 1.0.5	2026-12-26
   - Stated in the README that earlier commits hold recording dates in the 48 *_scans.tsv files as well as in the 48 *.vmrk files.
   - Added the condition key for the 32 stimulus codes, from the source script individual_compmemory.m, to the README and the 48 *_events.json files.

@@ -15,7 +15,7 @@
     }
   ],
   "License": "CC0-1.0",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "EthicsApprovals": [
     "All participants gave their written informed consent and were compensated with a voucher. The study had been approved prior to commencement by the Norwegian Centre for Research Data (NSD; project nr. 455 334)."
   ],
@@ -23,7 +23,7 @@
     {
       "DOI": "10.18710/LODKEF",
       "URL": "https://doi.org/10.18710/LODKEF",
-      "Version": "1"
+      "Version": "1.0"
     }
   ],
   "ReferencesAndLinks": [

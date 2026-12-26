@@ -27,5 +27,6 @@
             "High cutoff (Hz)": 1000,
             "Notch": "Off"
         }
-    }
+    },
+    "SoftwareVersions": "BrainVision Recorder Professional 1.20.0701"
 }
