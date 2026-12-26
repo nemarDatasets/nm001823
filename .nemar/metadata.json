@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for ‘The interplay of computational complexity and memory load during quantifier verification’",
-  "description": "This dataset contains continuous 32-channel EEG recordings from 48 participants performing a quantifier verification task. It accompanies a study of how computational complexity and memory load interact during the verification of quantifiers. The data are a BIDS conversion of the EEG portion of a DataverseNO deposit.",
-  "methods_description": "EEG was recorded continuously from 32 channels at 1000 Hz with the reference on the left mastoid. The amplifier used a 10 s time constant and a 1000 Hz high cutoff, and the recording software applied a 150 Hz high cutoff with no notch filter. Participants performed a quantifier verification task and gave written informed consent.",
+  "description": "Raw EEG recordings from 48 participants performing a quantifier verification task that manipulated the computational complexity of quantifiers (Aristotelian, numerical, proportional positive and proportional negative) and working memory load (2 or 4 digits). Data were recorded with 32 channels at 1000 Hz and converted to BIDS from a DataverseNO deposit. The dataset supports investigation of how computational complexity and memory load interact during sentence-picture verification.",
+  "methods_description": "Continuous 32-channel EEG was recorded at 1000 Hz with a left mastoid reference, a 10 s amplifier time constant and a 150 Hz software high cutoff. Participants verified quantified sentences presented word by word under low (2-digit) or high (4-digit) memory load. Event markers encode quantifier class, digit load, and sentence segment (quantifier, noun, true or false adjective).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,18 +40,19 @@
       "term": "quantifier verification"
     },
     {
-      "term": "computational complexity"
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
     },
     {
-      "term": "memory load"
+      "term": "computational complexity"
     },
     {
       "term": "language processing"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "semantics"
     }
   ],
   "related_identifiers": [
@@ -93,5 +94,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "0eb4095a4d2232c917823f53002269aab7dc84c86e49a219e281a9fdfd67d747"
+  "source_hash": "ee7f1939d34d9321bc419e5cbc79a85b94a89936b1cff408951e95e4e4f867ba"
 }
