@@ -1,37 +1,16 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Data for ‘The interplay of computational complexity and memory load during quantifier verification’",
+  "title": "Data for \u2018The interplay of computational complexity and memory load during quantifier verification\u2019",
   "description": "Raw, continuous BrainVision EEG recordings from 48 participants performing a picture-sentence verification task. Participants held two or four digits in memory while judging whether a sentence described a picture. The sentences contained Aristotelian, numerical, or proportional (positive and negative) quantifiers. The dataset supports investigation of how computational complexity and memory load interact during quantifier verification.",
   "methods_description": "EEG was recorded with a Brain Products actiCAP system with 32 electrodes and a left mastoid reference, at a sampling rate of 1000 Hz. Stimulus markers encode the word, quantifier class and digit memory load (2 or 4 digits). The BrainVision Recorder headers specify a 10 s amplifier time constant and a 150 Hz software high cutoff, with notch filtering off.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
-  "authors": {
-    "Heming Strømholt Bremnes": {
-      "orcid": "0000-0002-6390-5611",
-      "affiliations": [
-        {
-          "name": "NTNU – Norwegian University of Science and Technology"
-        }
-      ]
-    },
-    "Giosuè Baggio": {
-      "orcid": "0000-0001-5086-0365",
-      "affiliations": [
-        {
-          "name": "Language Aquisition and Language Processing Lab, Department of Language and Literature, Norwegian University of Science and Technology, Trondheim, Norway"
-        }
-      ]
-    },
-    "Jakub Szymanik": {
-      "orcid": "0000-0002-6145-6322",
-      "affiliations": [
-        {
-          "name": "Center for Mind/Brain Sciences, Department of Information Engineering and Computer Science, University of Trento, Trento, Italy"
-        }
-      ]
-    }
-  },
+  "authors": [
+    "Heming Str\u00f8mholt Bremnes",
+    "Jakub Szymanik",
+    "Giosu\u00e8 Baggio"
+  ],
   "keywords": [
     {
       "term": "EEG"
@@ -94,5 +73,6 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "32d259d5136fb2e5911220687c4c111646111cfac2653019c1fa3f7f9d5bca85"
+  "source_hash": "32d259d5136fb2e5911220687c4c111646111cfac2653019c1fa3f7f9d5bca85",
+  "name": "Data for \u2018The interplay of computational complexity and memory load during quantifier verification\u2019"
 }
