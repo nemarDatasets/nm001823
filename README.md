@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001823-blue)](https://doi.org/10.82901/nemar.nm001823)
+
 # Data for ‘The interplay of computational complexity and memory load during quantifier verification’
 
 This BIDS dataset contains the raw, continuous BrainVision EEG recordings from 48 participants in the picture–sentence verification experiment. During the `quantifier` task, participants remembered two or four digits while judging whether a sentence described a picture. The event table below identifies the word, quantifier class and memory load for each stimulus marker.
