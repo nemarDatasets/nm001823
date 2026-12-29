@@ -30,5 +30,6 @@
     "https://doi.org/10.1080/23273798.2023.2236253",
     "https://doi.org/10.18710/LODKEF"
   ],
-  "HowToAcknowledge": "Cite the paper: Bremnes, H. S., Szymanik, J., & Baggio, G. The interplay of computational complexity and memory load during quantifier verification. Language, Cognition and Neuroscience. https://doi.org/10.1080/23273798.2023.2236253. Cite the source data: https://doi.org/10.18710/LODKEF"
+  "HowToAcknowledge": "Cite the paper: Bremnes, H. S., Szymanik, J., & Baggio, G. The interplay of computational complexity and memory load during quantifier verification. Language, Cognition and Neuroscience. https://doi.org/10.1080/23273798.2023.2236253. Cite the source data: https://doi.org/10.18710/LODKEF",
+  "DatasetDOI": "10.82901/nemar.nm001823"
 }
